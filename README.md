@@ -394,3 +394,4 @@ Proprietary - All rights reserved © Fern & Fog Creations
 ---
 
 **Built with ❤️ using Next.js 16, React 19, and Shopify**
+
